@@ -1,0 +1,38 @@
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\obj\Debug\net8.0\MultiVendorManagement System.csproj.AssemblyReference.cache
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\obj\Debug\net8.0\MultiVendorManagement System.GeneratedMSBuildEditorConfig.editorconfig
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\obj\Debug\net8.0\MultiVendorManagement System.AssemblyInfoInputs.cache
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\obj\Debug\net8.0\MultiVendorManagement System.AssemblyInfo.cs
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\obj\Debug\net8.0\MultiVendorManagement System.csproj.CoreCompileInputs.cache
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\MultiVendorManagement System.exe
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\MultiVendorManagement System.deps.json
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\MultiVendorManagement System.runtimeconfig.json
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\MultiVendorManagement System.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\MultiVendorManagement System.pdb
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\Google.Protobuf.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\itextsharp.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\K4os.Compression.LZ4.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\K4os.Compression.LZ4.Streams.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\K4os.Hash.xxHash.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\MySql.Data.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\ZstdSharp.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\runtimes\win-x64\native\comerr64.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\runtimes\win-x64\native\gssapi64.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\runtimes\win-x64\native\k5sprt64.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\runtimes\win-x64\native\krb5_64.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\runtimes\win-x64\native\krbcc64.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\obj\Debug\net8.0\MultiVen.5BB2044D.Up2Date
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\obj\Debug\net8.0\MultiVendorManagement System.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\obj\Debug\net8.0\refint\MultiVendorManagement System.dll
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\obj\Debug\net8.0\MultiVendorManagement System.pdb
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\obj\Debug\net8.0\MultiVendorManagement System.genruntimeconfig.cache
+E:\New Multivendor Mgt Sys\MultiVendorManagement System\obj\Debug\net8.0\ref\MultiVendorManagement System.dll

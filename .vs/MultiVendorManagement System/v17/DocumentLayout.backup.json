@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\dataaccess\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:dataaccess\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\dataaccess\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:dataaccess\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\services\\vendorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:services\\vendorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\services\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:services\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\dataaccess\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:dataaccess\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\database\\schema.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:database\\schema.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\dataaccess\\vendorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:dataaccess\\vendorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\dataaccess\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:dataaccess\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\dataaccess\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:dataaccess\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|e:\\new multivendor mgt sys\\multivendormanagement system\\database\\schema.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{EDDCFBBF-8EBD-4DCD-A1EE-8300B90AE63A}|MultiVendorManagement System.csproj|solutionrelative:database\\schema.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VendorService.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\services\\VendorService.cs",
+              "RelativeDocumentMoniker": "services\\VendorService.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\services\\VendorService.cs",
+              "RelativeToolTip": "services\\VendorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:00:50.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "services\\CategoryService.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\services\\CategoryService.cs",
+              "RelativeToolTip": "services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:00:43.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "schema.sql ",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\database\\schema.sql",
+              "RelativeDocumentMoniker": "database\\schema.sql",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\database\\schema.sql",
+              "RelativeToolTip": "database\\schema.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-20T09:52:48.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\services\\ProductService.cs",
+              "RelativeDocumentMoniker": "services\\ProductService.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\services\\ProductService.cs",
+              "RelativeToolTip": "services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T09:35:22.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\services\\OrderService.cs",
+              "RelativeDocumentMoniker": "services\\OrderService.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\services\\OrderService.cs",
+              "RelativeToolTip": "services\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T09:35:21.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InvoiceService.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\services\\InvoiceService.cs",
+              "RelativeDocumentMoniker": "services\\InvoiceService.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\services\\InvoiceService.cs",
+              "RelativeToolTip": "services\\InvoiceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T09:35:16.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "dataaccess\\ProductRepository.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\ProductRepository.cs",
+              "RelativeToolTip": "dataaccess\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T09:28:56.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VendorRepository.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\VendorRepository.cs",
+              "RelativeDocumentMoniker": "dataaccess\\VendorRepository.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\VendorRepository.cs",
+              "RelativeToolTip": "dataaccess\\VendorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:49:03.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "dataaccess\\OrderRepository.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\OrderRepository.cs",
+              "RelativeToolTip": "dataaccess\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:49:02.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\IRepository.cs",
+              "RelativeDocumentMoniker": "dataaccess\\IRepository.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\IRepository.cs",
+              "RelativeToolTip": "dataaccess\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:48:58.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "dataaccess\\DatabaseConnection.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\DatabaseConnection.cs",
+              "RelativeToolTip": "dataaccess\\DatabaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:48:56.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "dataaccess\\CategoryRepository.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\dataaccess\\CategoryRepository.cs",
+              "RelativeToolTip": "dataaccess\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:48:53.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-20T08:27:49.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\New Multivendor Mgt Sys\\MultiVendorManagement System\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAYwJAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:27:04.06Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

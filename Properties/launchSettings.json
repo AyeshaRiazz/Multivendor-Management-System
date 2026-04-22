@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "MultiVendorManagement System": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
